@@ -1,3 +1,0 @@
-# Color Tool 
-
-## Documentation
