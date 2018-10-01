@@ -32,3 +32,13 @@
 - **Color Tile** - individual color
 
 - Click ➕ to add **Selected Color** to **Palette**
+
+### Saving a Palette
+
+- Click 💾 to save **Palette**
+
+- User will be prompted to enter a name
+
+### View Saved Palettes
+
+- Click 🎨 to view 
