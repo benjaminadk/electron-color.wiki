@@ -42,3 +42,20 @@
 ### View Saved Palettes
 
 - Click 🎨 to view 
+
+## Dropper Usage
+
+- Click Eye Dropper icon 
+
+### Crosshair Mode
+
+- Zoomed section appears in upper right
+- Click the screen to lock the Zoomed section
+- Click a Box in the Zoomed section to select color
+- The Highlighted Box is moved with arrow buttons or via click
+- Selected Color is displayed below Zoomed section
+- Click ✔️ to exit and save Selected Color
+
+### Analyzer Mode
+
+- Click 
