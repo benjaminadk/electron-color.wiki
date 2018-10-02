@@ -45,10 +45,12 @@
 
 ## Dropper Usage
 
-- Click Eye Dropper icon 
+- Click <img src="https://lh3.googleusercontent.com/mGwZ4bqqZKB4MOGt0sut_ECBa8xJnPeAS1hmbcOSu9-RJXuwjjJUIfhXkr-1g2YOAqqRbTI=w128-h128-e365" width="25" height="25"/> to enter Dropper
+- Click ✖️ to exit
 
 ### Crosshair Mode
 
+- Returns one color from screen
 - Zoomed section appears in upper right
 - Click the screen to lock the Zoomed section
 - Click a Box in the Zoomed section to select color
@@ -56,6 +58,12 @@
 - Selected Color is displayed below Zoomed section
 - Click ✔️ to exit and save Selected Color
 
+### Refresh Dropper
+
+- Click 🔄 to refresh 
+- Use whenever the visible screen changes
+
 ### Analyzer Mode
 
-- Click 
+- Returns 8 most prevalent colors from screen
+- Click 🔍 to activate Analyzer 
