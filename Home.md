@@ -1,5 +1,5 @@
 <p align='center'>
-<img src="https://s3-us-west-1.amazonaws.com/benjaminadk/picker-icon-3.png"/>
+<img src="https://s3-us-west-1.amazonaws.com/benjaminadk/picker-icon-4.png"/>
 </p>
 
 # Documentation
