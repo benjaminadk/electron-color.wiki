@@ -1,3 +1,7 @@
-[Home](https://github.com/benjaminadk/electron-color/wiki/Home)
+# Table of Contents
 
-[Basic Usage](https://github.com/benjaminadk/electron-color/wiki/Basic-Usage)
+* [Home][home]
+* [Basic Usage][basic]
+
+[home][https://github.com/benjaminadk/electron-color/wiki/Home)]
+[basic](https://github.com/benjaminadk/electron-color/wiki/Basic-Usage)
